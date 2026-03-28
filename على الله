@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<head>
+<title>  الرجاء المسامحة </title> 
+<meta charset="UTF-8">
+<style>
+    img{
+        width: 150px;
+        height: 150px;
+        margin-top: auto;
+    }
+a{
+    color: red;
+
+
+}
+</style>
+</head>
+<body>
+    <H1 style="color: red;text-align: center;" ><b>هذه الرسالة الى زيزو الاسطورة</b></H1>'
+    <div style="text-align: center;"><img src="pic/f.jpg" alt="f"></div>
+    <p style="text-align: center;color: blue;">لا للعداوة لا للعنصرية لا للحزازية وبن يتكرر هذا الامر مرة اخرى الرجاء السماح </p>
+    
+    <div style="text-align: center;"> <a href="https://youtube.com/shorts/vrAyNmh2m5I?si=Yp6z2Bq3QIzhasIZ" >اهداء فور يو </a>
+</div>
+    </body>
+</html>
